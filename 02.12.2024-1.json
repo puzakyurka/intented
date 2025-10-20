@@ -1,0 +1,25 @@
+{
+    "name": "Judy Davis",
+    "age": 5,
+    "address": {
+        "street": "Ferguson Village",
+        "city": "Robbinsmouth",
+        "state": "Nebraska",
+        "zip": "80157"
+    },
+    "contact": {
+        "phone": "(645)721-9179x4601",
+        "servicePhone": "800776635"
+    },
+    "birthday": "2020-08-03",
+    "ip": "4.53.225.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport reflect not network agree production discuss across. Kitchen a environment traditional use quality better. Class program believe apply center including.",
+        "bio": "Myself ago pressure may cause over. Raise worker him water.\nDog form maybe inside."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
