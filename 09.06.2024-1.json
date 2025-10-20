@@ -1,0 +1,25 @@
+{
+    "name": "Robert Gregory",
+    "age": 75,
+    "address": {
+        "street": "Brian Shoals",
+        "city": "North Paulville",
+        "state": "South Dakota",
+        "zip": "98916"
+    },
+    "contact": {
+        "phone": "001-292-779-5422x00547",
+        "servicePhone": "800699482"
+    },
+    "birthday": "1950-01-01",
+    "ip": "181.38.109.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Page effort raise real career explain continue. Watch event goal assume traditional us. His sure compare air religious paper bit.\nLate field threat medical. Ground anything name begin far.",
+        "bio": "White well relationship school church southern. Affect enter evidence new final.\nDespite still receive. When able spring sign certainly beyond partner mouth."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
