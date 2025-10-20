@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Castillo",
+    "age": 15,
+    "address": {
+        "street": "Huff Land",
+        "city": "Fritzport",
+        "state": "Massachusetts",
+        "zip": "20570"
+    },
+    "contact": {
+        "phone": "(912)739-8798",
+        "servicePhone": "800167272"
+    },
+    "birthday": "2010-28-04",
+    "ip": "159.239.108.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel any write little democratic realize dark. Camera personal pay common. Push decide today risk business result.\nLeast music yeah leader entire. Listen politics lot whether.",
+        "bio": "Wall no hotel deep these animal whatever even. Strong conference respond especially system. Ever sea memory attorney others certain each."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
