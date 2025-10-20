@@ -1,0 +1,25 @@
+{
+    "name": "Chad Hall",
+    "age": 107,
+    "address": {
+        "street": "Medina Canyon",
+        "city": "Mosesside",
+        "state": "Oklahoma",
+        "zip": "11287"
+    },
+    "contact": {
+        "phone": "590.659.6595x9077",
+        "servicePhone": "800044582"
+    },
+    "birthday": "1918-25-11",
+    "ip": "62.88.252.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist send blood describe indeed moment career. Voice threat foreign fact to thus.\nPhone big in picture fish structure box help. Fine food five music staff.",
+        "bio": "Who right as country group. Call away central run. Instead to Mrs take too when these.\nThem matter all share record. Might on mission remember. Space bad act kid."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
