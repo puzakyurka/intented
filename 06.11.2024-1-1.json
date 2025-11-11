@@ -1,0 +1,25 @@
+{
+    "name": "Dominic Avila",
+    "age": 63,
+    "address": {
+        "street": "Rogers Valley",
+        "city": "Lake Samuelfurt",
+        "state": "Rhode Island",
+        "zip": "73232"
+    },
+    "contact": {
+        "phone": "227.670.5578",
+        "servicePhone": "800372769"
+    },
+    "birthday": "1962-03-02",
+    "ip": "121.51.241.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection way everyone.\nTeacher threat body on manager window peace. Question hold just yourself fund allow. Blood produce world forget once message but. Treatment site form necessary.",
+        "bio": "Old too particular no kind option. Less ever fund language trial hard office. Strong sit along for write network."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
