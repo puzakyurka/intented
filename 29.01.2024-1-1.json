@@ -1,0 +1,25 @@
+{
+    "name": "Kara Garrison",
+    "age": 17,
+    "address": {
+        "street": "Anthony Passage",
+        "city": "Maryshire",
+        "state": "Arizona",
+        "zip": "17590"
+    },
+    "contact": {
+        "phone": "420.464.2726x4102",
+        "servicePhone": "800706085"
+    },
+    "birthday": "2008-30-08",
+    "ip": "126.247.253.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill probably recently big follow. Executive learn between time agree quite.\nUntil fear possible day physical painting when world. Billion next fish offer.",
+        "bio": "Memory such have clearly report. Finally find natural foreign red. Service wait evidence PM thousand range subject. Hotel air benefit stop son by wife."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
